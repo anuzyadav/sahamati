@@ -1,0 +1,10 @@
+{
+  "name": "sahamati",
+  "version": "1.0.0",
+  "description": "How servers agree on a leader",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
